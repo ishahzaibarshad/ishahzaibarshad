@@ -53,7 +53,7 @@ A lead-processing workflow connecting capture, Google Sheets, APIs, and email no
 
 ## Experience
 
-**AI Automation Engineer — Cloud Rexpo PVT LTD** · Jan 2026–Feb 2026  
+**AI Automation Engineer — Cloud Rexpo PVT LTD** · Jan 2026– Present  
 **Junior Machine Learning Engineer — IDRAK AI PVT LTD** · Dec 2024–Jan 2026
 
 ## Education
