@@ -1,68 +1,55 @@
 # Shahzaib Arshad
 
-**AI Engineer | Generative AI · RAG · Voice AI · Machine Learning · Automation**
+**AI Engineer | LLM Agents · RAG · Real-Time Voice AI · Python**
 
-I build applied AI systems and backend tools, with hands-on projects in document question answering, speech classification, real-time voice agents, and workflow automation. My public work includes a grounded RAG and lead-scoring assessment, an audio-classification web app, LiveKit voice-agent prototypes, and a FastAPI hospital monitoring system.
+AI Engineer with 2 years of experience building LLM applications, RAG systems and real-time voice agents. Currently AI Engineer at Bin Amir Technologies. Open to remote AI Engineer, LLM Engineer and Voice AI Engineer roles.
 
-[Email](mailto:engineershahzaibarshad@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shahzaib-arshad-butt/) · [GitHub](https://github.com/ishahzaibarshad)
+[LinkedIn](https://www.linkedin.com/in/shahzaib-arshad-butt/) · [Portfolio](https://shahzaibarshad.base44.app)
+
+## Experience (2 years)
+
+**AI Engineer · Bin Amir Technologies** · Jan 2026 – Present · Rawalpindi
+Voice AI agents, RAG pipelines, FastAPI services and AI automation, deployed with Docker on AWS ECS.
+
+**Junior Machine Learning Engineer · IDRAK AI** · Dec 2024 – Jan 2026 · Islamabad
+AI chatbots, ML pipelines for preprocessing, training and evaluation, FastAPI model serving.
 
 ## Selected projects
 
-### [MGC AI assessment](https://github.com/ishahzaibarshad/mgc-ai-assessment) · RAG, ML, SQL, Flask
+### [Final expense voice agent](https://github.com/ishahzaibarshad/livekit-final-expense-agent) · LiveKit, Groq Whisper, Cartesia
+Outbound voice workflow that qualifies leads (age, name, interest) and transfers the SIP call to a licensed agent. Groq Whisper for speech recognition, Cartesia for speech, Silero VAD for turn detection.
 
-A small, explainable assessment project with local TF-IDF retrieval over supplied documents, explicit handling of conflicting or missing information, SQL data analysis, and a logistic-regression lead-scoring baseline. The web interface brings the document Q&A and scoring workflows together. The project reports Average Precision from its training run rather than claiming a fixed benchmark.
+### [LiveKit room assistant](https://github.com/ishahzaibarshad/livekit-room-voice-assistant) · LiveKit Agents, Groq, Cartesia
+Real-time room based voice assistant with Groq language and speech services, Cartesia TTS, Silero VAD and live transcription.
 
-### [Synthetic speech detection](https://github.com/ishahzaibarshad/synthetic-speech-detection) · Audio ML, Flask, Hugging Face
+### [Call management platform](https://github.com/ishahzaibarshad/livekit-twilio-call-management) · FastAPI, LiveKit, Twilio, SQLite
+Call management backend with FastAPI routes, a scripted voice agent, Twilio integration, contact and call management and a dashboard. Twilio to LiveKit audio bridge is in progress.
 
-A Flask upload flow that uses a pretrained Hugging Face audio-classification model to label uploaded speech. Audio is loaded and resampled with librosa before inference. The repository does not publish an evaluation result, so no accuracy figure is claimed.
+### [Sales intelligence app](https://github.com/ishahzaibarshad/real-estate-ai-assessment) · RAG, ML, SQL, Flask
+Grounded document Q&A with explicit handling of conflicting or missing information, SQL analysis of 9,000+ CRM leads and a logistic regression lead scoring baseline evaluated with Average Precision, all behind a Flask interface.
 
-### [Twilio LiveKit outbound agent](https://github.com/ishahzaibarshad/twilio-livekit-outbound-agent) · Voice AI, FastAPI, Twilio
-
-A prototype repository containing a FastAPI outbound-call API, Twilio webhook and media-stream handling, and a scripted LiveKit voice agent. The repository’s run notes identify the Twilio-to-LiveKit audio bridge as unfinished work, so this is presented as a prototype rather than a verified end-to-end calling product.
-
-### [Final-expense voice agent](https://github.com/ishahzaibarshad/Complete_Lk_Agent_System_Outbound) · LiveKit, Groq, Cartesia
-
-A deterministic voice workflow that collects age and name, checks interest, and can transfer a SIP call to a licensed agent when transfer is enabled and configured. Speech recognition uses Groq Whisper; speech output uses Cartesia, with Silero VAD. The flow does not use an LLM for its qualification steps.
-
-### [LiveKit outbound caller example](https://github.com/ishahzaibarshad/livekit-outbound-caller-agent) · SIP, Deepgram, OpenAI
-
-A Python LiveKit Agents example that places an outbound SIP call and runs a voice pipeline with Deepgram speech recognition, OpenAI language and speech services, and Silero VAD. The availability and appointment actions in the sample are placeholders rather than a connected scheduling system. The README will credit the upstream example it references.
-
-### [LiveKit and Twilio call management](https://github.com/ishahzaibarshad/livekit-twilio-call-management) · FastAPI, LiveKit, Twilio, SQLite
-
-A call-management prototype with FastAPI routes, a scripted voice-agent workflow, a Twilio integration, a dashboard, contact and call-management components, and an optional Streamlit interface. The repository’s run guide still lists the Twilio-to-LiveKit audio bridge as a remaining integration task. Its similarly named companion repository contains the same source files; I’m treating these as one portfolio project rather than two distinct implementations.
+### [Synthetic speech detection](https://github.com/ishahzaibarshad/synthetic-speech-detection) · Audio ML, Hugging Face, Flask
+Upload flow that classifies speech as real or AI generated using a Hugging Face audio classification model, with librosa loading and resampling.
 
 ### [Nurse call management system](https://github.com/ishahzaibarshad/nurse-call-management-system) · FastAPI, MySQL, WebSockets
+Hospital monitoring system that receives L7700 device events over UDP, stores them in MySQL, pushes live updates over WebSockets and streams RTSP camera feeds to the browser.
 
-A hospital monitoring system that receives L7700 device events over UDP, decodes and stores them in MySQL, sends live updates over WebSockets, and streams RTSP camera feeds to the browser as MJPEG.
+### [Twilio LiveKit outbound agent](https://github.com/ishahzaibarshad/twilio-livekit-outbound-agent) · FastAPI, Twilio, LiveKit (prototype)
+FastAPI outbound call API with Twilio webhooks and media stream handling plus a scripted LiveKit agent.
 
-### [LiveKit room assistant](https://github.com/ishahzaibarshad/Lk_voice_agent_complete) · LiveKit, Groq, Cartesia
+## Stack
 
-A real-time room-based voice assistant built with LiveKit Agents. It combines Groq language and speech services, Cartesia text-to-speech, and Silero voice activity detection, and enables room transcription.
-
-### Make.com lead automation · Workflow automation
-
-A lead-processing workflow connecting capture, Google Sheets, APIs, and email notifications for tracking and follow-up. This project is described in my existing profile README but does not currently have a public repository linked here.
-
-## Focus areas
-
-- **Generative AI and RAG:** grounded document Q&A, retrieval, conflict handling
-- **Voice AI:** LiveKit Agents, speech recognition, text-to-speech, call workflows
-- **Machine learning:** audio classification, data preparation, baseline modeling, evaluation
-- **AI engineering and automation:** Python, FastAPI, Flask, SQL, APIs, webhooks, Make.com
-
-## Experience
-
-**AI Automation Engineer — Cloud Rexpo PVT LTD** · Jan 2026– Present  
-**Junior Machine Learning Engineer — IDRAK AI PVT LTD** · Dec 2024–Jan 2026
+- **LLM and RAG:** LangChain, OpenAI, Gemini, Groq, pgvector, FAISS
+- **Voice AI:** LiveKit Agents, Twilio, Vapi, Deepgram, Cartesia, Whisper, Silero VAD
+- **Backend:** Python, FastAPI, Flask, PostgreSQL, MySQL, WebSockets
+- **ML:** PyTorch, scikit-learn, Hugging Face, pandas
+- **Deploy and automation:** Docker, AWS ECS, n8n, Make.com
 
 ## Education
 
-**B.S. Software Engineering** — National University of Modern Languages, Islamabad · 2021–2025
+**B.S. Software Engineering** · National University of Modern Languages, Islamabad · 2021 – 2025
 
 ## Certifications
 
-- Machine Learning Specialization — DeepLearning.AI
-- Prompt Engineering — DeepLearning.AI
-- Practical AI and Machine Learning certifications — Hugging Face
-
+- Machine Learning Specialization · DeepLearning.AI
+- Prompt Engineering · DeepLearning.AI
