@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="260" viewBox="0 0 600 260" role="img" aria-labelledby="t d">
+<title id="t">Synthetic Speech Detection project card</title>
+<desc id="d">Synthetic Speech Detection: Fine-tuned Wav2Vec2 flags AI voices. Status: FINAL YEAR. Stack: PyTorch, Hugging Face, Wav2Vec2, librosa, Flask. Flow: upload to resample to classify to verdict.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#060912"/><stop offset="1" stop-color="#0c1222"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+  </linearGradient>
+  <linearGradient id="accentV" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+  </pattern>
+  <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowV" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#a78bfa" stop-opacity="0.2"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+  </radialGradient>
+  
+</defs>
+<rect width="600" height="260" rx="16" fill="url(#bg)"/><rect width="600" height="260" rx="16" fill="url(#grid)"/><rect x="0.5" y="0.5" width="599" height="259" rx="16" fill="none" stroke="#1c2740"/>
+<circle cx="560" cy="20" r="160" fill="url(#glowC)" opacity=".7"/>
+<rect x="24" y="28" width="84" height="84" rx="16" fill="#ffffff" fill-opacity="0.035" stroke="#1c2740"/>
+<g transform="translate(36 40)"><g fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M2 28h6l4-12 6 26 6-34 6 30 5-14 4 4h5" stroke="#22d3ee"/>
+<path d="M48 22l8-4 8 4v8c0 7-4 11-8 13-4-2-8-6-8-13v-8Z" stroke="#a78bfa" fill="#0c1222"/><path d="m52 30 3 3 5-6" stroke="#a78bfa"/></g></g>
+<text x="126" y="48" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#22d3ee" letter-spacing="1.5">AUDIO ML · DEEPFAKE</text>
+<text x="126" y="80" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#e6edf3">Synthetic Speech Detection</text>
+<text x="126" y="108" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">Fine-tuned Wav2Vec2 flags AI voices</text>
+<rect x="482" y="30" width="94" height="24" rx="12" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.6"/>
+<text x="529" y="46.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#a78bfa">FINAL YEAR</text>
+<rect x="24" y="136" width="552" height="44" rx="10" fill="#000" fill-opacity="0.25" stroke="#1c2740"/>
+<text x="36" y="163" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#cbd5e1">upload</text>
+<path d="M131 153 l5 5 -5 5" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round"/>
+<text x="181" y="163" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#cbd5e1">resample</text>
+<path d="M293 153 l5 5 -5 5" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round"/>
+<text x="343" y="163" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#cbd5e1">classify</text>
+<path d="M455 153 l5 5 -5 5" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round"/>
+<text x="505" y="163" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#cbd5e1">verdict</text>
+<rect x="24" y="200" width="79" height="32" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#1c2740"/>
+<text x="63" y="221" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">PyTorch</text>
+<rect x="111" y="200" width="118" height="32" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#1c2740"/>
+<text x="170" y="221" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">Hugging Face</text>
+<rect x="237" y="200" width="87" height="32" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#1c2740"/>
+<text x="280" y="221" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">Wav2Vec2</text>
+<rect x="332" y="200" width="79" height="32" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#1c2740"/>
+<text x="371" y="221" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">librosa</text>
+<rect x="419" y="200" width="63" height="32" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#1c2740"/>
+<text x="450" y="221" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">Flask</text>
+</svg>

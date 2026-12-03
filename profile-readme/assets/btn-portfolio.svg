@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="48" viewBox="0 0 176 48" role="img" aria-labelledby="t d">
+<title id="t">Portfolio</title>
+<desc id="d">Portfolio</desc>
+<defs><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x="1" y="1" width="174" height="46" rx="12" fill="#0c1222" stroke="url(#b)" stroke-width="1.5"/><g fill="none" stroke="#e6edf3" stroke-width="1.8"><circle cx="32" cy="24" r="10"/><path d="M22 24h20M32 14c3 3 4.5 6.5 4.5 10S35 31 32 34c-3-3-4.5-6.5-4.5-10S29 17 32 14Z"/></g><text x="54" y="30" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e6edf3">Portfolio</text><path d="M146 19l5 5-5 5" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

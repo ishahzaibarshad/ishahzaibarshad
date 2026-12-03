@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="t d">
+<title id="t">Interested in building intelligent solutions together? Let's connect.</title>
+<desc id="d">Interested in building intelligent solutions together? Let's connect.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#060912"/><stop offset="1" stop-color="#0c1222"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+  </linearGradient>
+  <linearGradient id="accentV" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+  </pattern>
+  <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowV" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#a78bfa" stop-opacity="0.2"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+  </radialGradient>
+  
+</defs>
+<rect width="1200" height="150" rx="20" fill="url(#bg)"/><rect width="1200" height="150" rx="20" fill="url(#grid)"/><rect x="0.5" y="0.5" width="1199" height="149" rx="20" fill="none" stroke="#1c2740"/>
+<path d="M0 86 C200 72 400 100 600 86 S1000 72 1200 86" fill="none" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1.5"><animate attributeName="d" values="M0 86 C200 72 400 100 600 86 S1000 72 1200 86;M0 86 C200 100 400 72 600 86 S1000 100 1200 86;M0 86 C200 72 400 100 600 86 S1000 72 1200 86" dur="7s" repeatCount="indefinite"/></path><path d="M0 92 C200 82 400 102 600 92 S1000 82 1200 92" fill="none" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1.5"><animate attributeName="d" values="M0 92 C200 82 400 102 600 92 S1000 82 1200 92;M0 92 C200 102 400 82 600 92 S1000 102 1200 92;M0 92 C200 82 400 102 600 92 S1000 82 1200 92" dur="9s" repeatCount="indefinite"/></path><path d="M0 98 C200 91 400 105 600 98 S1000 91 1200 98" fill="none" stroke="#60a5fa" stroke-opacity="0.35" stroke-width="1.5"><animate attributeName="d" values="M0 98 C200 91 400 105 600 98 S1000 91 1200 98;M0 98 C200 105 400 91 600 98 S1000 105 1200 98;M0 98 C200 91 400 105 600 98 S1000 91 1200 98" dur="11s" repeatCount="indefinite"/></path>
+<text x="600" y="48" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#e6edf3">Interested in building intelligent solutions together? Let's connect.</text>
+<text x="600" y="132" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#5b6b84">~/ai-lab <tspan fill="#22d3ee">$</tspan> exit 0  ·  thanks for visiting</text>
+</svg>
